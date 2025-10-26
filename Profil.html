@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil Saya - Pelajar PPLG</title>
+
+  <!-- Font + style simple -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin:0; padding:0; font-family: 'Poppins', sans-serif; }
+    body { background:#222831; color:#EEEEEE; line-height:1.6; padding-bottom:100px; }
+
+    header {
+      background:#00ADB5; color:white; text-align:center;
+      padding:48px 20px; border-radius:0 0 24px 24px;
+    }
+    header h1 { font-size:1.8rem; margin-bottom:6px; }
+    header p { opacity:0.95; }
+
+    section { padding:28px 18px; max-width:900px; margin:18px auto; }
+    section h2 {
+      color:#00ADB5; margin-bottom:12px;
+      border-left:6px solid #00ADB5; padding-left:12px;
+      font-size:1.25rem;
+    }
+img {
+  border-radius: 50%;
+  border: 3px solid #00ADB5;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+    /* card style untuk bagian */
+    .card {
+      background:#393E46; border-radius:14px; padding:18px; margin-top:10px;
+    }
+
+    /* perjalanan list */
+    ul.clean { list-style:none; padding:0; margin:0; }
+    ul.clean li { background:#2E3237; margin:10px 0; padding:12px; border-radius:10px; }
+
+    /* skill bar */
+    .skill { margin-bottom:14px; }
+    .bar { width:100%; background:#2b2f33; height:10px; border-radius:10px; overflow:hidden; }
+    .fill { height:10px; background:#00ADB5; border-radius:10px; }
+
+    /* galeri */
+    .galeri-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap:10px; }
+    .galeri-grid img { width:100%; border-radius:10px; display:block; }
+
+    /* motivasi */
+    #motivasi button {
+      background:#00ADB5; border:none; color:#fff; padding:10px 16px; border-radius:10px; cursor:pointer;
+      transition: transform .15s ease;
+    }
+    #motivasi button:active { transform: scale(.98); }
+
+    /* kontak */
+    #kontak ul { list-style:none; padding:0; }
+    #kontak li { background:#2b2f33; margin:8px 0; padding:10px; border-radius:10px; }
+    #kontak a { color:#00ADB5; text-decoration:none; }
+    #kontak a:hover { text-decoration:underline; }
+
+    footer {
+      text-align:center; background:#00ADB5; color:#fff; padding:14px 10px; border-radius:18px 18px 0 0;
+      max-width:900px; margin:20px auto 40px;
+    }
+
+    /* tombol back-to-top */
+    #btnTop {
+      position: fixed; right: 18px; bottom: 18px; background:#00ADB5; color:#fff;
+      padding:10px 12px; border-radius:50%; border:none; display:none; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,0.3);
+    }
+
+    /* pointer cursor untuk area yang bisa diklik */
+    .clickable { cursor:pointer; }
+
+    /* responsive text */
+    @media (min-width:600px) {
+      header h1 { font-size:2.2rem; }
+      section { padding:36px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Halo, Saya Javier 👋</h1>
+    <p>Pelajar PPLG yang sedang belajar HTML dan desain di Canva.</p>
+  </header>
+
+  <section id="tentang">
+  <h2>Tentang Saya</h2>
+  <a href="https://ibb.co.com/s93G36Jk"><img src="https://i.ibb.co.com/F47M70qN/IMG-20251002-WA0048.jpg" alt="IMG-20251002-WA0048" border="0"></a><br /><br />
+  <p>Saya suka belajar hal baru di dunia teknologi dan ingin membangun masa depan lewat skill digital.</p>
+</section>
+
+  <section id="mimpi" class="clickable" title="Klik untuk motivasi">
+    <h2>Mimpi Saya</h2>
+    <div class="card">
+      <p>Saya ingin jadi web developer yang bisa bantu orang lewat teknologi sederhana.</p>
+    </div>
+  </section>
+
+  <section id="perjalanan">
+    <h2>Perjalanan Saya</h2>
+    <ul class="clean">
+      <li>Belajar HTML dan CSS dasar</li>
+      <li>Mencoba bikin desain kecil di Canva</li>
+      <li>Rencana buka warkop kecil  untuk membeli laptop dan sambil belajar menggunakan android </li>
+    </ul>
+  </section>
+
+  <section id="skill">
+    <h2>Skill Saya</h2>
+    <div class="card">
+      <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><div class="fill" style="width:40%"></div></div>
+      </div>
+      <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><div class="fill" style="width:36%"></div></div>
+      </div>
+      <div class="skill">
+        <p>Desain Canva</p>
+        <div class="bar"><div class="fill" style="width:50%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeri">
+    <h2>Galeri Saya</h2>
+    <div class="galeri-grid">
+      <img src="foto1.jpg" alt="desain1">
+      <img src="foto2.jpg" alt="desain2">
+      <img src="foto3.jpg" alt="desain3">
+    </div>
+  </section>
+
+  <section id="motivasi">
+    <h2>Kata Motivasi Hari Ini</h2>
+    <div class="card">
+      <p id="pesan">Klik tombol untuk dapat motivasi!</p>
+      <button id="btnMotiv">✨ Tampilkan Motivasi</button>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Hubungi Saya</h2>
+    <p>Kalau mau ngobrol atau kerja bareng, hubungi saya lewat:</p>
+    <ul>
+      <li>Email: <a href="mailto:javierilham89@gmail.com">javierilham89@gmail.com</a></li>
+      <li>Instagram: <a href="https://www.instagram.com/ilham.javier_?igsh=cjRjbGkyZGRoOHo0" target="_blank" rel="noopener">ilham.javier1</a></li>
+      <li>WhatsApp: <a href="Ayo chat di WhatsApp, aplikasi yang cepat, sederhana, dan aman untuk berkirim pesan dan menelepon secara gratis. Dapatkan di https://whatsapp.com/dl/
+
+" target="_blank" rel="noopener">Klik untuk chat</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>"Kecil bukan berarti nggak bisa berkembang." — Javier</p>
+  </footer>
+
+  <button id="btnTop" title="Ke atas">↑</button>
+
+  <!-- JavaScript: taruh di bagian bawah, sebelum penutup body -->
+  <script>
+    // Motivasi acak
+    const motiv = [
+      "Jangan takut mulai dari nol, karena angka nol pun bisa berkembang.",
+      "Diam bukan berarti lemah, kadang sedang menyiapkan langkah besar.",
+      "Belajar pelan itu tidak apa-apa, asal jangan berhenti.",
+      "Hasil besar datang dari langkah kecil yang konsisten.",
+      "Kamu nggak perlu sempurna, cukup terus maju."
+    ];
+
+    document.getElementById('btnMotiv').addEventListener('click', function() {
+      const i = Math.floor(Math.random() * motiv.length);
+      document.getElementById('pesan').innerText = motiv[i];
+    });
+
+    // Klik pada section mimpi -> tampil motivasi
+    document.getElementById('mimpi').addEventListener('click', function() {
+      const i = Math.floor(Math.random() * motiv.length);
+      document.getElementById('pesan').innerText = motiv[i];
+      // efek singkat
+      this.style.transform = "scale(1.02)";
+      setTimeout(()=> this.style.transform = "scale(1)", 150);
+    });
+
+    // Tombol Back to Top
+    const btnTop = document.getElementById('btnTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 250) btnTop.style.display = 'block';
+      else btnTop.style.display = 'none';
+    });
+    btnTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+
+</body>
+</html>
